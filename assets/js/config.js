@@ -8,7 +8,7 @@
  *    Leave empty and the chat widget will offer WhatsApp / booking instead.
  */
 window.SV_CONFIG = {
-  WEB3FORMS_KEY: "YOUR_WEB3FORMS_ACCESS_KEY",
+  WEB3FORMS_KEY: "f0e312df-6825-44fd-8e85-4c63ee005f22",
   CHAT_ENDPOINT: "",
 
   brand: "Saraswati Vidyapeeth",
