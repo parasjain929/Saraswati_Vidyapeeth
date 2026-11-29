@@ -1,0 +1,24 @@
+name = "sv-counsellor"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Cloudflare Workers AI: free daily allowance, no API key needed.
+[ai]
+binding = "AI"
+
+[vars]
+# Comma-separated list of sites allowed to call the chat endpoint.
+# Add your GitHub Pages URL (e.g. https://<username>.github.io) if you use it before the custom domain.
+ALLOWED_ORIGINS = "https://www.saraswatividyapeeth.in,https://saraswatividyapeeth.in,http://localhost:5510"
+# Any Workers AI text-generation model (see developers.cloudflare.com/workers-ai/models).
+# Smaller models use less of the free allowance, e.g. "@cf/meta/llama-3.1-8b-instruct".
+AI_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+
+# 20 chat messages per minute per visitor IP.
+[[ratelimits]]
+name = "CHAT_LIMITER"
+namespace_id = "1001"
+
+  [ratelimits.simple]
+  limit = 20
+  period = 60
