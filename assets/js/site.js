@@ -10,12 +10,7 @@
   };
   window.SV_ICON = ICON;
 
-  var MARK =
-    '<svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">' +
-    '<path d="M6 37V18a14 14 0 0 1 28 0v19" fill="none" stroke="currentColor" stroke-width="1.6"/>' +
-    '<path d="M20 12.5c-2.8 3.9-2.8 8.9 0 13.2 2.8-4.3 2.8-9.3 0-13.2Z" fill="#a87c3f"/>' +
-    '<path d="M19.4 26.4c-4.3-.6-7.8-3.6-8.9-8.2 4.2.3 7.8 3.4 8.9 8.2ZM20.6 26.4c4.3-.6 7.8-3.6 8.9-8.2-4.2.3-7.8 3.4-8.9 8.2Z" fill="currentColor"/>' +
-    '<path d="M12 31h16" stroke="#a87c3f" stroke-width="1.6"/></svg>';
+  var MARK = '<img class="brand-mark" src="assets/img/logo.png" alt="" width="44" height="44">';
 
   var NAV = [
     ["About", "about.html"],
